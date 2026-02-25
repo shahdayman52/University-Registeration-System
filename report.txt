@@ -1,0 +1,11 @@
+Student: s (ID: 1)
+  Course: s | Grade: 70.0 | Status: PASS
+Average: 70.0
+
+Student: a (ID: 2)
+Average: 0.0
+
+Student: ss (ID: 3)
+  Course: s | Grade: -1.0 | Status: FAIL
+Average: 0.0
+
